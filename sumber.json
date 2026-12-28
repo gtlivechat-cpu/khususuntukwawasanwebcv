@@ -451,6 +451,80 @@
           "https://creativecommons.org/licenses/by/4.0/"
         ]
       ]
+    },
+    {
+      "id": [
+        71501,
+        72500
+      ],
+      "sources": [
+        [
+          "Gahtan, J., K. R. Knapp, C. J. Schreck, H. J. Diamond, J. P. Kossin, M. C. Kruk, 2024. International Best Track Archive for Climate Stewardship (IBTrACS) Project, Version 4r01. Since 1980, selected 72-hour windows on main tracks, NOAA National Centers for Environmental Information. Accessed 2026-12-28.",
+          "https://doi.org/10.25921/82ty-9e16",
+          "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.since1980.list.v04r01.csv"
+        ],
+        [
+          "Knapp, K. R., M. C. Kruk, D. H. Levinson, H. J. Diamond, C. J. Neumann, 2010. The International Best Track Archive for Climate Stewardship (IBTrACS), Unifying tropical cyclone best track data. Bulletin of the American Meteorological Society, 91, 363–376.",
+          "https://doi.org/10.1175/2009BAMS2755.1",
+          "https://www.ncei.noaa.gov/products/international-best-track-archive"
+        ],
+        [
+          "IBTrACS v04r01 column documentation. NATURE, WMO_WIND, WMO_PRES, WMO_AGENCY, TRACK_TYPE, LAT, LON and ISO_TIME.",
+          "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/doc/IBTrACS_v04r01_column_documentation.pdf"
+        ]
+      ]
+    },
+    {
+      "id": [
+        72501,
+        73500
+      ],
+      "sources": [
+        [
+          "NASA Jet Propulsion Laboratory, Solar System Dynamics. Small-Body Element Tables. Numbered asteroids at MJD 61200 TDB, retrieved 2026-12-28. Elliptic two-body approximations from selected records.",
+          "https://ssd.jpl.nasa.gov/sb/elem_tables.html",
+          "https://ssd.jpl.nasa.gov/dat/ELEMENTS.NUMBR.gz"
+        ],
+        [
+          "NASA JPL Solar System Dynamics. Astrodynamic parameters, astronomical unit, heliocentric gravitational constant and Julian year.",
+          "https://ssd.jpl.nasa.gov/astro_par.html"
+        ],
+        [
+          "NASA Science, Asteroid Facts.",
+          "https://science.nasa.gov/solar-system/asteroids/facts/"
+        ],
+        [
+          "NASA JPL Solar System Dynamics. Kepler equation and conversion from orbital plane coordinates. Calculations here keep the selected asteroid elements fixed.",
+          "https://ssd.jpl.nasa.gov/planets/approx_pos.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        73501,
+        74500
+      ],
+      "sources": [
+        [
+          "US EPA. ENERGY STAR Certified Heat Pumps. Selected paired model ratings and calculations, data accessed 2026-12-28. No endorsement implied.",
+          "https://data.energystar.gov/api/v3/views/83eb-xbyy/export.csv?accessType=DOWNLOAD",
+          "https://edg.epa.gov/EPA_Data_License.html"
+        ],
+        [
+          "US EPA. ENERGY STAR, Air-Source Heat Pumps Key Product Criteria, definitions and test conditions.",
+          "https://www.energystar.gov/products/air_source_heat_pumps/key-product-criteria",
+          "https://www.energystar.gov/products/air_source_heat_pumps"
+        ],
+        [
+          "NIST Guide to the SI, Appendix B.8. International Table Btu conversions and temperature scales.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "https://www.nist.gov/pml/owm/si-units-temperature"
+        ],
+        [
+          "US Energy Information Administration, British thermal units.",
+          "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php"
+        ]
+      ]
     }
   ]
 }
