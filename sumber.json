@@ -227,6 +227,79 @@
           "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars"
         ]
       ]
+    },
+    {
+      "id": [
+        59501,
+        61500
+      ],
+      "sources": [
+        [
+          "OurAirports, airports.csv, IATA and reference coordinates, public domain",
+          "https://ourairports.com/data/",
+          "https://github.com/davidmegginson/ourairports-data"
+        ],
+        [
+          "GeoNames, city labels, adapted, CC BY 4.0",
+          "https://www.geonames.org/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "C. F. F. Karney (2013), Algorithms for geodesics. WGS 84, GeographicLib, PROJ. Spherical and map comparisons computed here.",
+          "https://doi.org/10.1007/s00190-012-0578-z",
+          "https://geographiclib.sourceforge.io/geod.html",
+          "https://proj.org/en/stable/geodesic.html"
+        ],
+        [
+          "BIPM, SI Brochure. NIST, units outside the SI.",
+          "https://www.bipm.org/en/publications/si-brochure",
+          "https://physics.nist.gov/cuu/Units/outside.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        61501,
+        62500
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. Test Car List data, target road load coefficients. Model years 2022–2026.",
+          "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy"
+        ],
+        [
+          "2026 Test Car List",
+          "https://www.epa.gov/system/files/documents/2026-11/26-testcar-2026-11-24.xlsx"
+        ],
+        [
+          "2025 Test Car List",
+          "https://www.epa.gov/system/files/documents/2026-01/25-testcar-2026-01-21.xlsx"
+        ],
+        [
+          "2024 Test Car List",
+          "https://www.epa.gov/system/files/documents/2025-05/24-testcar-2025-05.xlsx"
+        ],
+        [
+          "2023 Test Car List",
+          "https://www.epa.gov/system/files/documents/2024-05/23-testcar-2024-05-17_0.xlsx"
+        ],
+        [
+          "2022 Test Car List",
+          "https://www.epa.gov/system/files/documents/2023-06/22-testcar-2023-06-13.xlsx"
+        ],
+        [
+          "EPA fuel economy and EV range testing. Laboratory context.",
+          "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing"
+        ],
+        [
+          "NIST Special Publication 811, Appendix B.8, conversion factors",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b8"
+        ],
+        [
+          "OpenStax University Physics 1, Chapter 7, work and power",
+          "https://openstax.org/books/university-physics-volume-1/pages/7-4-power"
+        ]
+      ]
     }
   ]
 }
