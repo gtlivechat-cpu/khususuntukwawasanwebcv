@@ -184,6 +184,49 @@
           "https://github.com/jhlywa/chess.js"
         ]
       ]
+    },
+    {
+      "id": [
+        56501,
+        58000
+      ],
+      "sources": [
+        [
+          "USDA Agricultural Research Service, FoodData Central, SR Legacy, April 2018, CC0",
+          "https://fdc.nal.usda.gov/download-datasets/",
+          "https://fdc.nal.usda.gov/api-guide/"
+        ],
+        [
+          "USDA National Nutrient Database for Standard Reference, Release 28, documentation, May 2016, nutrient definitions and weights",
+          "https://fdc.nal.usda.gov/data-documentation/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        58001,
+        59500
+      ],
+      "sources": [
+        [
+          "Mattia Verga, OpenNGC. Catalogue fields and adapted numerical dataset under CC BY-SA 4.0. Selection, coordinates, cross matches, projected angles, charts and comparisons adapted. DOI 10.21938/y.1ejWUD_MQ6b_eDFoVbbw",
+          "https://github.com/mattiaverga/OpenNGC",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        [
+          "OpenNGC field definitions, J2000.0 and V magnitude",
+          "https://github.com/mattiaverga/OpenNGC/blob/master/NGC_guide.txt"
+        ],
+        [
+          "Astropy coordinates, constellation boundaries and on-sky separation",
+          "https://docs.astropy.org/en/stable/coordinates/",
+          "https://docs.astropy.org/en/stable/api/astropy.coordinates.get_constellation.html"
+        ],
+        [
+          "OpenStax Astronomy 2e, 17.1 The Brightness of Stars, magnitude and apparent flux",
+          "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars"
+        ]
+      ]
     }
   ]
 }
