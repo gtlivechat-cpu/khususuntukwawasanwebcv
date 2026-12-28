@@ -1,6 +1,6 @@
 {
   "volume": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "info": {
     "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Data .bin berisi empat bita panjang JSON tanpa kompresi (big-endian), disusul JSON UTF-8 terkompresi zlib.",
     "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. Each .bin file contains a four-byte big-endian length for the uncompressed JSON followed by zlib-compressed UTF-8 JSON.",
@@ -105,6 +105,33 @@
         [
           "IANA Time Zone Database",
           "https://www.iana.org/time-zones"
+        ]
+      ]
+    },
+    {
+      "id": [
+        50001,
+        50500
+      ],
+      "sources": [
+        [
+          "IANA Time Zone Database 2026c",
+          "https://www.iana.org/time-zones",
+          "https://data.iana.org/time-zones/releases/tzdata2026c.tar.gz"
+        ],
+        [
+          "GeoNames • cities5000, alternateNamesV2 • 2026-12-26 • CC BY 4.0",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "C. F. F. Karney (2013), Algorithms for geodesics, Journal of Geodesy 87, 43–55. WGS 84.",
+          "https://arxiv.org/abs/1109.4448",
+          "https://geographiclib.sourceforge.io/geod.html"
+        ],
+        [
+          "US Naval Observatory • The Equation of Time",
+          "https://aa.usno.navy.mil/faq/eqtime"
         ]
       ]
     }
