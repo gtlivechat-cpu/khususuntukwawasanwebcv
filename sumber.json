@@ -525,6 +525,33 @@
           "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php"
         ]
       ]
+    },
+    {
+      "id": [
+        74501,
+        75000
+      ],
+      "sources": [
+        [
+          "JPL Solar System Dynamics, DE421. Topocentric apparent solar centre, WGS 84 at zero ellipsoidal height, no refraction. Computed with Skyfield 1.55.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://rhodesmill.org/skyfield/almanac.html"
+        ],
+        [
+          "GeoNames, cities5000, alternateNamesV2. Localised labels and geographic coordinates. CC BY 4.0.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database 2026f.",
+          "https://www.iana.org/time-zones",
+          "https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz"
+        ],
+        [
+          "U.S. Naval Observatory. The equation of time and true solar time.",
+          "https://aa.usno.navy.mil/faq/eqtime"
+        ]
+      ]
     }
   ]
 }
