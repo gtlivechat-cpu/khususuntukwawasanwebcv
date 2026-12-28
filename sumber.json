@@ -351,6 +351,52 @@
           "Reference radius for a spherical disk model."
         ]
       ]
+    },
+    {
+      "id": [
+        65501,
+        67000
+      ],
+      "sources": [
+        [
+          "World Cube Association. Official results database, export v2.0.2, 28 December 2026. Selected 3×3×3 finals, aggregate and anonymised analysis.",
+          "https://www.worldcubeassociation.org/export/results",
+          "The information in this file may be re-published, in whole or in part, as long\nas users are clearly notified of the following:\n\n> This information is based on competition results owned and maintained by the\n> World Cube Assocation, published at https://worldcubeassociation.org/results\n> as of December 28, 2026."
+        ],
+        [
+          "World Cube Association, event 333, round f, format a, result values in hundredths of a second. Five attempts per line.",
+          "https://www.worldcubeassociation.org/regulations/",
+          "https://www.worldcubeassociation.org/results"
+        ]
+      ]
+    },
+    {
+      "id": [
+        67001,
+        68500
+      ],
+      "sources": [
+        [
+          "SABR, The Lahman Baseball Database 1871–2025, © 1996–2025 SABR, donated by Sean Lahman. Selected numerical data and calculations adapted under CC BY-SA 3.0 Unported.",
+          "https://sabr.org/lahman-database/",
+          "https://creativecommons.org/licenses/by-sa/3.0/"
+        ],
+        [
+          "Lahman Baseball Database, license and field definitions. Batting and People data distributed in the Lahman R package via Rdatasets.",
+          "https://sabr.box.com/shared/static/qtgh1olzcaauz5x234wqx8huixizff8l.txt",
+          "https://cran.r-project.org/package=Lahman"
+        ],
+        [
+          "MLB Glossary, at-bat and total bases.",
+          "https://www.mlb.com/glossary/standard-stats/at-bat",
+          "https://www.mlb.com/glossary/standard-stats/total-bases"
+        ],
+        [
+          "MLB Glossary, OBP and SLG.",
+          "https://www.mlb.com/glossary/standard-stats/on-base-percentage",
+          "https://www.mlb.com/glossary/standard-stats/slugging-percentage"
+        ]
+      ]
     }
   ]
 }
