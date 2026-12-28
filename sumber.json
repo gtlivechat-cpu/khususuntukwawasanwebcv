@@ -159,6 +159,31 @@
           "https://geographiclib.sourceforge.io/geod.html"
         ]
       ]
+    },
+    {
+      "id": [
+        53501,
+        56500
+      ],
+      "sources": [
+        [
+          "Lichess • Puzzle database • 2026-12-24 • CC0 1.0 • PuzzleId, FEN, Moves",
+          "https://database.lichess.org/#puzzles",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "Standard Algebraic Notation, FEN, PGN • Steven J. Edwards",
+          "https://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm"
+        ],
+        [
+          "python-chess • move generation, SAN, checkmate",
+          "https://python-chess.readthedocs.io/en/latest/core.html"
+        ],
+        [
+          "chess.js 1.4.0 • independent replay",
+          "https://github.com/jhlywa/chess.js"
+        ]
+      ]
     }
   ]
 }
