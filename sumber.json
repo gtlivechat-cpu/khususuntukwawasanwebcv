@@ -1,0 +1,112 @@
+{
+  "volume": 1,
+  "date": "2026-12-27",
+  "info": {
+    "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
+    "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
+    "ms": "Pemilihan, pengiraan dan penyesuaian lima bahasa. Setiap rencana menyatakan sumber dalam bahagian kaedah. Pakej JSON mengandungi data zlib dalam Base64.",
+    "fr": "Sélection, calculs et adaptation en cinq langues. Chaque article cite ses sources dans la partie méthode. Les fichiers JSON contiennent des données zlib encodées en Base64.",
+    "es": "Selección, cálculos y adaptación en cinco idiomas. Las fuentes se citan en el apartado de método. Los paquetes JSON contienen datos zlib codificados en Base64."
+  },
+  "records": [
+    {
+      "id": [
+        1,
+        8250
+      ],
+      "sources": [
+        [
+          "Climatic Research Unit, University of East Anglia. CRU TS 4.09, 1991–2020. Harris et al. (2020), doi:10.1038/s41597-020-0453-3",
+          "https://crudata.uea.ac.uk/cru/data/hrg/cru_ts_4.09/",
+          "https://opendatacommons.org/licenses/odbl/1-0/",
+          "The derived climate database is made available under the Open Database License (ODbL) v1.0. The corresponding records are provided in full in this volume."
+        ],
+        [
+          "GeoNames, geographical database, cities1000 / cities15000",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        8251,
+        15000
+      ],
+      "sources": [
+        [
+          "GeoNames, geographical database, cities1000 / cities15000",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database",
+          "https://www.iana.org/time-zones"
+        ],
+        [
+          "NOAA Global Monitoring Laboratory, General Solar Position Calculations",
+          "https://gml.noaa.gov/grad/solcalc/solareqns.PDF"
+        ]
+      ]
+    },
+    {
+      "id": [
+        15001,
+        18000
+      ],
+      "sources": [
+        [
+          "OurAirports, airports.csv, public domain",
+          "https://ourairports.com/data/"
+        ],
+        [
+          "GeoNames, geographical database, cities1000 / cities15000",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database",
+          "https://www.iana.org/time-zones"
+        ]
+      ]
+    },
+    {
+      "id": [
+        18001,
+        24000
+      ],
+      "sources": [
+        [
+          "Social Security Administration, Popular Baby Names, national files, 2026",
+          "https://www.ssa.gov/oact/babynames/limits.html"
+        ],
+        [
+          "Insee, Fichier des prénoms, prenoms-2025-nat.csv, 2026, Licence Ouverte 2.0",
+          "https://www.insee.fr/",
+          "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        24001,
+        25000
+      ],
+      "sources": [
+        [
+          "US Geological Survey, ANSS Comprehensive Earthquake Catalog (ComCat). doi:10.5066/F7MS3QZH",
+          "https://earthquake.usgs.gov/data/comcat/"
+        ],
+        [
+          "GeoNames, geographical database, cities1000 / cities15000",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database",
+          "https://www.iana.org/time-zones"
+        ]
+      ]
+    }
+  ]
+}
