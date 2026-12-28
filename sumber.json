@@ -300,6 +300,57 @@
           "https://openstax.org/books/university-physics-volume-1/pages/7-4-power"
         ]
       ]
+    },
+    {
+      "id": [
+        62501,
+        63000
+      ],
+      "sources": [
+        [
+          "Carnegie Mellon University, The CMU Pronouncing Dictionary (CMUdict). American English ARPAbet entries, selected forms and IPA adaptation.",
+          "https://github.com/cmusphinx/cmudict",
+          "Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n\n1. Redistributions of source code must retain the above copyright\n   notice, this list of conditions and the following disclaimer.\n   The contents of this file are deemed to be source code.\n\n2. Redistributions in binary form must reproduce the above copyright\n   notice, this list of conditions and the following disclaimer in\n   the documentation and/or other materials provided with the\n   distribution.\n\nThis work was supported in part by funding from the Defense Advanced\nResearch Projects Agency, the Office of Naval Research and the National\nScience Foundation of the United States of America, and by member\ncompanies of the Carnegie Mellon Sphinx Speech Consortium. We acknowledge\nthe contributions of many volunteers to the expansion and improvement of\nthis dictionary.\n\nTHIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND\nANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,\nTHE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\nPURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL CARNEGIE MELLON UNIVERSITY\nNOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\nSPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\nLIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\nDATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\nTHEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+        ],
+        [
+          "Cambridge Dictionary, English Grammar Today. Verbs, basic forms.",
+          "https://dictionary.cambridge.org/grammar/british-grammar/verbs-basic-forms",
+          "Grammar reference. All example sentences are original."
+        ]
+      ]
+    },
+    {
+      "id": [
+        63001,
+        65500
+      ],
+      "sources": [
+        [
+          "JPL Solar System Dynamics. DE421 lunar and solar ephemerides, processed with Skyfield 1.55. WGS 84 at zero ellipsoidal height.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://rhodesmill.org/skyfield/almanac.html"
+        ],
+        [
+          "U.S. Naval Observatory, Astronomical Applications Department. 2027 phase times used for independent comparison. Geometric centre crossing here differs from standard rise.",
+          "https://aa.usno.navy.mil/api/moon/phases/year?year=2027",
+          "https://aa.usno.navy.mil/faq/RST_defs"
+        ],
+        [
+          "GeoNames, cities5000 and alternateNamesV2. 2026-12-26. Localised labels, coordinates and time zones. CC BY 4.0.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database 2026f. Local time projections for 2027.",
+          "https://www.iana.org/time-zones",
+          "https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz"
+        ],
+        [
+          "NASA, Moon Fact Sheet, volumetric mean radius 1737.4 km.",
+          "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+          "Reference radius for a spherical disk model."
+        ]
+      ]
     }
   ]
 }
