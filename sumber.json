@@ -134,6 +134,31 @@
           "https://aa.usno.navy.mil/faq/eqtime"
         ]
       ]
+    },
+    {
+      "id": [
+        50501,
+        53500
+      ],
+      "sources": [
+        [
+          "NOAA National Centers for Environmental Information. 2022. ETOPO 2022 15 Arc-Second Global Relief Model. NOAA NCEI. Surface, 60″ GeoTIFF, EGM2008. 2026-12-28. CC0 1.0.",
+          "https://doi.org/10.25921/fd45-gt74",
+          "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+          "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "GeoNames • cities5000, alternateNamesV2 • 2026-12-26 • CC BY 4.0",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "C. F. F. Karney (2013). Algorithms for geodesics, Journal of Geodesy, 87, 43–55. WGS 84.",
+          "https://doi.org/10.1007/s00190-012-0578-z",
+          "https://geographiclib.sourceforge.io/geod.html"
+        ]
+      ]
     }
   ]
 }
