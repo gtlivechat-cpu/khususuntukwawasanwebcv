@@ -1,6 +1,6 @@
 {
   "volume": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "info": {
     "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Data .bin berisi empat bita panjang JSON tanpa kompresi (big-endian), disusul JSON UTF-8 terkompresi zlib.",
     "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. Each .bin file contains a four-byte big-endian length for the uncompressed JSON followed by zlib-compressed UTF-8 JSON.",
@@ -550,6 +550,25 @@
         [
           "U.S. Naval Observatory. The equation of time and true solar time.",
           "https://aa.usno.navy.mil/faq/eqtime"
+        ]
+      ]
+    },
+    {
+      "id": [
+        100001,
+        100500
+      ],
+      "sources": [
+        [
+          "Original seven-piece grid puzzles. Each silhouette checked under rotations and reflections. Independent verification by exact cover of quarter cells and by polygon intersection."
+        ],
+        [
+          "NRICH, University of Cambridge. Tangrams.",
+          "https://nrich.maths.org/problems/tangrams"
+        ],
+        [
+          "Wolfram MathWorld. Shoelace Formula.",
+          "https://mathworld.wolfram.com/ShoelaceFormula.html"
         ]
       ]
     }
