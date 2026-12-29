@@ -571,6 +571,75 @@
           "https://mathworld.wolfram.com/ShoelaceFormula.html"
         ]
       ]
+    },
+    {
+      "id": [
+        100501,
+        102000
+      ],
+      "sources": [
+        [
+          "MTA New York City Transit. Regular GTFS snapshot 20261028-fall-2026-pick-with-long-term-supplements. Weekday, 2026-11-18. Derived analysis, archived locally. Static schedule, without most temporary changes. SHA-256 acb122715bd90aeacf61f4559722ccf0b7de9c63317200a6dd7480246488f1e6.",
+          "https://www.mta.info/developers",
+          "https://www.mta.info/developers/terms-and-conditions"
+        ],
+        [
+          "GTFS Schedule Reference. Trips, stops, calendars and stop times.",
+          "https://gtfs.org/documentation/schedule/reference/"
+        ],
+        [
+          "GeographicLib. WGS 84 inverse geodesic calculations between stop coordinates.",
+          "https://geographiclib.sourceforge.io/html/python/"
+        ],
+        [
+          "MTA guide to riding the subway.",
+          "https://www.mta.info/guides/riding-the-subway"
+        ]
+      ]
+    },
+    {
+      "id": [
+        102001,
+        103500
+      ],
+      "sources": [
+        [
+          "The Meteoritical Society via NASA, Meteorite Landings. Historical table, 1500 selected records agreed in both distributions. The record numbers identify the subset.",
+          "https://catalog.data.gov/dataset/meteorite-landings"
+        ],
+        [
+          "TidyTuesday 2019-06-11. NASA and The Meteoritical Society.",
+          "https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2019/2019-06-11/meteorites.csv",
+          "https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2019/2019-06-11/readme.md"
+        ],
+        [
+          "NASA, Meteorite Landings. Kaggle CC0 historical extract. Definitions and warnings about dates and coordinates.",
+          "https://www.kaggle.com/datasets/nasa/meteorite-landings",
+          "https://www.kaggle.com/api/v1/datasets/download/nasa/meteorite-landings"
+        ],
+        [
+          "NASA Science. Meteors and Meteorites.",
+          "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+        ],
+        [
+          "Natural History Museum, London. Types of meteorites.",
+          "https://www.nhm.ac.uk/discover/types-of-meteorites.html"
+        ],
+        [
+          "Washington University in St. Louis. Metal in ordinary chondrites.",
+          "https://sites.wustl.edu/meteoritesite/items/ordinary-chondrites/"
+        ],
+        [
+          "GeographicLib. Geodesics on WGS 84.",
+          "https://geographiclib.sourceforge.io/html/python/"
+        ],
+        [
+          "Van Schmus & Wood (1967), A chemical-petrologic classification for the chondritic meteorites. GCA 31, 747–765. Petrologic types and group terminology.",
+          "https://doi.org/10.1016/S0016-7037(67)80030-9",
+          "https://en.wikipedia.org/wiki/Chondrite",
+          "https://en.wikipedia.org/wiki/Ordinary_chondrite"
+        ]
+      ]
     }
   ]
 }
