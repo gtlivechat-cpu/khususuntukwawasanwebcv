@@ -765,6 +765,89 @@
           "https://www.epa.gov/system/files/documents/2024-05/ws-products-indoor-tank-type-toilets-v2-final-spec.pdf"
         ]
       ]
+    },
+    {
+      "id": [
+        106501,
+        108000
+      ],
+      "sources": [
+        [
+          "Matzka, J., Bronkalla, O., Tornow, K., Elger, K. and Stolle, C. (2021). Geomagnetic Kp index, V. 1.0. GFZ Data Services. CC BY 4.0. Geomagnetic Observatory Niemegk, GFZ Helmholtz Centre for Geosciences. Selected definitive Kp, ap, Ap from 1932–2025, regrouped with new calculations.",
+          "https://doi.org/10.5880/Kp.0001",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt",
+          "https://kp.gfz.de/app/files/Kp_ap_since_1932.txt"
+        ],
+        [
+          "Matzka, J., Stolle, C., Yamazaki, Y., Bronkalla, O. and Morschhauser, A. (2021). The geomagnetic Kp index and derived indices of geomagnetic activity. Space Weather.",
+          "https://doi.org/10.1029/2020SW002641",
+          "https://kp.gfz.de/en/about-kp",
+          "https://kp.gfz.de/en/data"
+        ],
+        [
+          "NOAA Space Weather Prediction Center. Planetary K-index. Aurora. Tips on Viewing the Aurora.",
+          "https://www.swpc.noaa.gov/products/planetary-k-index",
+          "https://www.swpc.noaa.gov/phenomena/aurora",
+          "https://www.swpc.noaa.gov/content/tips-viewing-aurora"
+        ],
+        [
+          "NASA Science. Auroras.",
+          "https://science.nasa.gov/sun/auroras/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        108001,
+        108500
+      ],
+      "sources": [
+        [
+          "Abdelrahman Atef, Roller Coasters Data, Kaggle, Apache 2.0. Selected historical facts only. Metric conversions and scenarios calculated independently.",
+          "https://www.kaggle.com/datasets/abdelrahmanatef01/roller-coasters-data",
+          "https://www.kaggle.com/api/v1/datasets/view/abdelrahmanatef01/roller-coasters-data",
+          "https://www.apache.org/licenses/LICENSE-2.0"
+        ],
+        [
+          "Matching ride and park names checked against The Devastator, Roller Coaster Data from Around the World. Historical numerical comparisons only, without relying on its inconsistent unit labels.",
+          "https://www.kaggle.com/api/v1/datasets/view/thedevastator/roller-coaster-data-from-around-the-world"
+        ],
+        [
+          "Additional comparison where available. Rob Mulla, The Rollercoaster Database, CC0.",
+          "https://www.kaggle.com/api/v1/datasets/view/robikscube/rollercoaster-database"
+        ],
+        [
+          "NIST, Guide to the SI, Appendix B.8. International foot, mile per hour and standard gravity.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ],
+        [
+          "The Physics Classroom. Energy Transformation on a Roller Coaster and Amusement Park Physics.",
+          "https://www.physicsclassroom.com/mmedia/energy/ce.cfm",
+          "https://www.physicsclassroom.com/class/circles/Lesson-2/Amusement-Park-Physics"
+        ]
+      ]
+    },
+    {
+      "id": [
+        108501,
+        109500
+      ],
+      "sources": [
+        [
+          "Original 5 by 5 visibility puzzles, clues, explanations and diagrams. Every solution checked against all 161280 Latin squares, all row and column passes recomputed independently, rotation and reflection duplicates excluded."
+        ],
+        [
+          "Definitions of permutations and Latin squares, Wolfram MathWorld, and count of Latin squares, OEIS A002860.",
+          "https://mathworld.wolfram.com/LatinSquare.html",
+          "https://oeis.org/A002860",
+          "https://mathworld.wolfram.com/Permutation.html"
+        ],
+        [
+          "Visibility rules, Towers, chapter 31. General rules only. No levels, code or artwork imported.",
+          "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/doc/towers.html"
+        ]
+      ]
     }
   ]
 }
