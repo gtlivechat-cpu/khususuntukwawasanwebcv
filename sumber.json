@@ -1357,6 +1357,123 @@
           "https://en.wikipedia.org/wiki/2015_Hong_Kong_Super_Series"
         ]
       ]
+    },
+    {
+      "id": [
+        121501,
+        122500
+      ],
+      "sources": [
+        [
+          "ggplot2, diamonds data, 53940 round-cut records, row numbers from 1 in original order. Three copies cross-checked. Transformations use the listed dimensions, carats and category codes. Cases omit all prices. These are data interpretation exercises, not grading reports.",
+          "https://ggplot2.tidyverse.org/reference/diamonds.html",
+          "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/diamonds.csv",
+          "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/ggplot2/diamonds.csv",
+          "https://www.kaggle.com/datasets/joebeachcapital/diamonds"
+        ],
+        [
+          "Gemological Institute of America. Diamond quality factors, metric carats, cut proportions, colour and clarity. Dataset cut labels retained as categories only. Footprints, changes of scale and rounding intervals are mathematical models.",
+          "https://www.gia.edu/diamond-quality-factor",
+          "https://4cs.gia.edu/en-us/diamond-carat-weight/",
+          "https://4cs.gia.edu/en-us/diamond-cut/",
+          "https://4cs.gia.edu/en-us/diamond-clarity/",
+          "https://4cs.gia.edu/en-us/diamond-color/"
+        ],
+        [
+          "National Institute of Standards and Technology. SI Units, mass.",
+          "https://www.nist.gov/pml/owm/si-units-mass"
+        ]
+      ]
+    },
+    {
+      "id": [
+        122501,
+        123500
+      ],
+      "sources": [
+        [
+          "The Paleobiology Database (PBDB), CC BY 4.0. Roman Rozen, Paleobiology Database Global Dinosaur Occurrences (Kaggle). Adapted occurrence, taxon and collection fields only. One species-level record per genus with distinct collection context when available. Source indices and original years retained, classifications may change. Variables and record definitions documented by the PBDB.",
+          "https://www.kaggle.com/datasets/romanrozen/paleobiodb-global-dinosaur-occurrences",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://paleobiodb.org/data1.2/",
+          "https://paleobiodb.org/data1.2/occs/list_doc.html",
+          "https://paleobiodb.org/data1.2/taxa/list_doc.html",
+          "https://paleobiodb.org/data1.2/colls/list_doc.html",
+          "https://paleobiodb.org/data1.2/occs/single_doc.html"
+        ],
+        [
+          "Numerical period limits rounded to one decimal place from International Commission on Stratigraphy, International Chronostratigraphic Chart, 2024/12. Dinosaur age and Mesozoic context via the Natural History Museum, American Museum of Natural History and US NPS. Cross-check of genus spellings against list only.",
+          "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf",
+          "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html",
+          "https://www.nps.gov/subjects/geology/time-scale.htm",
+          "https://www.amnh.org/dinosaurs/dinosaur-facts",
+          "https://en.wikipedia.org/wiki/List_of_dinosaur_genera"
+        ],
+        [
+          "GPlates plate reconstructions, recorded mid-age paleolatitudes, estimates only. Sediment, geological time and preservation background via Physical Geology (2nd edition, BCcampus), Natural History Museum and British Geological Survey.",
+          "https://www.gplates.org/",
+          "https://www.nhm.ac.uk/discover/how-are-fossils-formed.html",
+          "https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/fossils/",
+          "https://opentextbc.ca/physicalgeology2ed/chapter/6-3-depositional-environments-and-sedimentary-basins/",
+          "https://opentextbc.ca/physicalgeology2ed/chapter/8-1-the-geological-time-scale/",
+          "https://opentextbc.ca/physicalgeology2ed/chapter/10-3-geological-renaissance-of-the-mid-20th-century/",
+          "https://www.nps.gov/subjects/geology/plate-tectonics.htm",
+          "https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/",
+          "https://www.nps.gov/subjects/geology/fluvial-landforms.htm"
+        ]
+      ]
+    },
+    {
+      "id": [
+        123501,
+        124000
+      ],
+      "sources": [
+        [
+          "Pinyin for selected simplified words checked against three references. Yanis Zafirópulos, complete HSK vocabulary (MIT). mozillazg, phrase-pinyin-data. CC-CEDICT via MDBG, 2026-12-29 (CC BY-SA 4.0), character readings only, numerical tones converted to diacritics. Data attribution applies to readings. Independent learning exercises, analyses, glosses and example sentences.",
+          "https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/main/complete.json",
+          "https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/main/LICENSE",
+          "https://raw.githubusercontent.com/mozillazg/phrase-pinyin-data/master/large_pinyin.txt",
+          "https://github.com/mozillazg/phrase-pinyin-data",
+          "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        [
+          "Pinyin and tone rules, background reading. Encyclopaedia Britannica, AllSet Learning Chinese Pronunciation Wiki and Chinese Grammar Wiki, Pinyin and Standard Chinese phonology. Citation forms distinguished from speech. Tone frequencies refer only to the groups in these lessons.",
+          "https://www.britannica.com/topic/Pinyin-romanization",
+          "https://resources.allsetlearning.com/chinese/pronunciation/Tones",
+          "https://resources.allsetlearning.com/chinese/pronunciation/Pinyin",
+          "https://resources.allsetlearning.com/chinese/pronunciation/Tone_change_rules",
+          "https://resources.allsetlearning.com/chinese/pronunciation/Neutral_tone",
+          "https://en.wikipedia.org/wiki/Pinyin",
+          "https://en.wikipedia.org/wiki/Standard_Chinese_phonology",
+          "https://resources.allsetlearning.com/chinese/grammar/Basic_sentence_order",
+          "https://resources.allsetlearning.com/chinese/pronunciation/Third_tone"
+        ]
+      ]
+    },
+    {
+      "id": [
+        124001,
+        124500
+      ],
+      "sources": [
+        [
+          "Straight-sided pan substitutions and measuring guidance. PJ Hamel, King Arthur Baking, The essential alternative baking pan sizes. Stephanie Jaworski, Joy of Baking, Pan Sizes. Ingredient weights as a measuring approach via King Arthur Baking. The combinations, batters, masses, dimensions and exercises in this project are illustrative calculations, not tested recipes.",
+          "https://www.kingarthurbaking.com/blog/2019/04/23/the-essential-alternative-baking-pan-sizes",
+          "https://www.joyofbaking.com/PanSizes.html",
+          "https://www.kingarthurbaking.com/learn/ingredient-weight-chart"
+        ],
+        [
+          "Plane geometry and metric conversions. NIST Office of Weights and Measures, OpenStax Prealgebra 2e, Maths Is Fun. Safe handling of uncooked flour, US FDA.",
+          "https://www.mathsisfun.com/geometry/circle-area.html",
+          "https://www.mathsisfun.com/area.html",
+          "https://www.nist.gov/pml/owm/si-units-volume",
+          "https://www.nist.gov/pml/owm/si-units-length",
+          "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures",
+          "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know"
+        ]
+      ]
     }
   ]
 }
