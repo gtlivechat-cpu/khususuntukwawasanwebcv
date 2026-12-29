@@ -848,6 +848,157 @@
           "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/doc/towers.html"
         ]
       ]
+    },
+    {
+      "id": [
+        109501,
+        110000
+      ],
+      "sources": [
+        [
+          "NPS Visitor Use Statistics Data Package 2025. Historical observations on twelve parks, TRV, TRVH, TNRV and TOS.",
+          "https://doi.org/10.57830/2317666",
+          "https://www.nps.gov/subjects/socialscience/statistics-faq.htm",
+          "https://www.nps.gov/subjects/socialscience/visitor-use-statistics.htm"
+        ],
+        [
+          "JasonDTao, 1979–2025 subset and NPS 2025 source tables, CC0 1.0. Archive date 2026-11-15. Monthly and annual values checked against source snapshot.",
+          "https://www.kaggle.com/api/v1/datasets/view/jasondtao/us-national-park-visitation-1979-2025",
+          "https://www.kaggle.com/datasets/jasondtao/us-national-park-visitation-1979-2025"
+        ],
+        [
+          "TidyTuesday, national park recreation visits. Independent file confirming 456 overlapping park years through 2016.",
+          "https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2019/2019-09-17/national_parks.csv"
+        ],
+        [
+          "National Park Service, Acadia National Park.",
+          "https://www.nps.gov/acad/index.htm",
+          "https://www.nps.gov/acad/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Arches National Park.",
+          "https://www.nps.gov/arch/index.htm",
+          "https://www.nps.gov/arch/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Everglades National Park.",
+          "https://www.nps.gov/ever/index.htm",
+          "https://www.nps.gov/ever/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Glacier National Park.",
+          "https://www.nps.gov/glac/index.htm",
+          "https://www.nps.gov/glac/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Grand Canyon National Park.",
+          "https://www.nps.gov/grca/index.htm",
+          "https://www.nps.gov/grca/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Great Smoky Mountains National Park.",
+          "https://www.nps.gov/grsm/index.htm",
+          "https://www.nps.gov/grsm/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Joshua Tree National Park.",
+          "https://www.nps.gov/jotr/index.htm",
+          "https://www.nps.gov/jotr/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Olympic National Park.",
+          "https://www.nps.gov/olym/index.htm",
+          "https://www.nps.gov/olym/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Rocky Mountain National Park.",
+          "https://www.nps.gov/romo/index.htm",
+          "https://www.nps.gov/romo/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Yellowstone National Park.",
+          "https://www.nps.gov/yell/index.htm",
+          "https://www.nps.gov/yell/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Yosemite National Park.",
+          "https://www.nps.gov/yose/index.htm",
+          "https://www.nps.gov/yose/learn/nature/index.htm"
+        ],
+        [
+          "National Park Service, Zion National Park.",
+          "https://www.nps.gov/zion/index.htm",
+          "https://www.nps.gov/zion/learn/nature/index.htm"
+        ]
+      ]
+    },
+    {
+      "id": [
+        110001,
+        110500
+      ],
+      "sources": [
+        [
+          "Brian Rock, 2023 Marathon Results, CC BY 4.0. 500 selected U.S. race records. Counts, times aggregated by event and transformed to summary statistics. No individual results table or personal identifiers republished.",
+          "https://www.kaggle.com/datasets/runningwithrock/2023-marathon-results",
+          "https://www.kaggle.com/api/v1/datasets/view/runningwithrock/2023-marathon-results",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "World Athletics. Marathon. Standard distance of 42.195 km for the pace and projected splits in these examples.",
+          "https://worldathletics.org/en/disciplines/road-running/marathon"
+        ]
+      ]
+    },
+    {
+      "id": [
+        110501,
+        111500
+      ],
+      "sources": [
+        [
+          "Stuart J. Robbins. A New Global Database of Lunar Impact Craters, JGR Planets, 2019, and Lunar Crater Database v1 via Sujay Kapadnis (CC0). Circular and elliptical image fits, original IDs, 1,296,796 records scanned.",
+          "https://doi.org/10.1029/2018JE005592",
+          "https://www.kaggle.com/datasets/sujaykapadnis/moon-crater-database-v1-robbins"
+        ],
+        [
+          "IAU/WGPSN Gazetteer of Planetary Nomenclature via Wikipedia contributors, List of craters on the Moon. Names and comparison data only. Unique match, centres within 4% of listed diameter and diameters within 4%. Original selection, model and commentary.",
+          "https://planetarynames.wr.usgs.gov/",
+          "https://en.wikipedia.org/wiki/List_of_craters_on_the_Moon:_A–B",
+          "https://en.wikipedia.org/wiki/List_of_craters_on_the_Moon:_C–F",
+          "https://en.wikipedia.org/wiki/List_of_craters_on_the_Moon:_G–K",
+          "https://en.wikipedia.org/wiki/List_of_craters_on_the_Moon:_L–N",
+          "https://en.wikipedia.org/wiki/List_of_craters_on_the_Moon:_O–Q",
+          "https://en.wikipedia.org/wiki/List_of_craters_on_the_Moon:_R–S",
+          "https://en.wikipedia.org/wiki/List_of_craters_on_the_Moon:_T–Z"
+        ],
+        [
+          "NASA/JPL, Planetary Satellite Physical Parameters, mean radius 1737.4 km. NASA Science, Moon facts, Moon Craters. Lunar and Planetary Institute, Impact Cratering.",
+          "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "https://science.nasa.gov/moon/facts/",
+          "https://science.nasa.gov/moon/lunar-craters/",
+          "https://www.lpi.usra.edu/education/explore/shaping_the_planets/impact-cratering/",
+          "https://science.nasa.gov/moon/moon-phases/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        111501,
+        112500
+      ],
+      "sources": [
+        [
+          "Original three-colour square patchwork plans and diagrams. Finished front panels only. Dimensions in millimetres, 110 cm usable cutting width, seams specified per pattern. All quantities computed from each layout. References below describe terminology and techniques only.",
+          "https://www.vam.ac.uk/articles/an-introduction-to-quilting-and-patchwork"
+        ],
+        [
+          "Victoria and Albert Museum, An introduction to quilting and patchwork. Seam allowances and pressing. NIST, SI units of length.",
+          "https://en.wikipedia.org/wiki/Seam_allowance",
+          "https://www.generations-quilt-patterns.com/pressing-quilt-blocks.html",
+          "https://www.nist.gov/pml/owm/si-units-length"
+        ]
+      ]
     }
   ]
 }
