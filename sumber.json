@@ -1474,6 +1474,34 @@
           "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know"
         ]
       ]
+    },
+    {
+      "id": [
+        124501,
+        125000
+      ],
+      "sources": [
+        [
+          "Mohammad Hafiz Ismail (mypapit). KLCC Parking Occupancy 2016, Kaggle 2017, doi 10.34740/kaggle/dsv/8000, CC BY-SA 4.0. Adapted readings, derived data and plots under CC BY-SA 4.0, local text analysis original. Archive version through 2017-11-15. Original timestamp without timezone, exact seconds preserved. FULL=0. OPEN and unverified readings omitted. Selected non-overlapping windows of 16 quarter-hour slots. No real-time availability.",
+          "https://www.kaggle.com/datasets/mypapit/klccparking",
+          "https://doi.org/10.34740/kaggle/dsv/8000",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        [
+          "M. H. Ismail, T. R. Razak, R. A. J. M. Gining, S. S. M. Fauzi and A. Abdul-Aziz. Predicting vehicle parking space availability using multilayer perceptron neural network. IOP Conference Series: Materials Science and Engineering 1176 (2021) 012035. Sensor field and status definitions in section 3. Data selection and tests here are independent of the paper.",
+          "https://doi.org/10.1088/1757-899X/1176/1/012035",
+          "https://iopscience.iop.org/article/10.1088/1757-899X/1176/1/012035/pdf"
+        ],
+        [
+          "NIST/SEMATECH e-Handbook of Statistical Methods. Measures of location and spread, moving averages, run sequence plots. OpenStax Introductory Statistics 2e. KLCC Parking Management for current visitor information.",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+          "https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc421.htm",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/runseqpl.htm",
+          "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+          "https://www.klccparking.com.my/"
+        ]
+      ]
     }
   ]
 }
