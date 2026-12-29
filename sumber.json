@@ -640,6 +640,131 @@
           "https://en.wikipedia.org/wiki/Ordinary_chondrite"
         ]
       ]
+    },
+    {
+      "id": [
+        103501,
+        105000
+      ],
+      "sources": [
+        [
+          "Wyatt Walsh, NBA Database, Kaggle. Game and line_score CSV. Selected historical game data, joined and transformed for comparisons. The derived data remain available under CC BY-SA 4.0.",
+          "https://www.kaggle.com/datasets/wyattowalsh/basketball",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        [
+          "Independent score cross-check, FiveThirtyEight, Historical NBA Elo. Data via Basketball Reference. CC BY 4.0.",
+          "https://raw.githubusercontent.com/fivethirtyeight/data/master/nba-elo/nbaallelo.csv",
+          "https://raw.githubusercontent.com/fivethirtyeight/data/master/nba-elo/README.md",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Additional cross-check of final scores and team totals, Nathan Lauga.",
+          "https://www.kaggle.com/datasets/nathanlauga/nba-games"
+        ],
+        [
+          "NBA official scoring and timing and NBA Stats glossary. Terms, including eFG%.",
+          "https://official.nba.com/rule-no-5-scoring-and-timing/",
+          "https://www.nba.com/stats/help/glossary"
+        ]
+      ]
+    },
+    {
+      "id": [
+        105001,
+        105500
+      ],
+      "sources": [
+        [
+          "EPA WaterSense. WaterSense-Labeled-Products-12292026.xlsx, 29 December 2026. Download Full Product List. Selected model references for educational calculations. No endorsement or market availability implied. SHA-256 25ad4482b96c51be42a08e908bf5f124be54ec4833602a48b14e5416fd1c8e7e.",
+          "https://lookforwatersense.epa.gov/Product-Search-Results-Showerhead.html",
+          "https://www.epa.gov/watersense/watersense-label"
+        ],
+        [
+          "NIST SP 811, Appendix B.8. Approximate US liquid gallon conversion to litres, 3.785412.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ],
+        [
+          "EPA WaterSense, Understanding Your Water Bill and Fix a Leak Week.",
+          "https://www.epa.gov/watersense/understanding-your-water-bill",
+          "https://www.epa.gov/watersense/fix-leak-week"
+        ],
+        [
+          "EPA WaterSense. Showerheads. Flow, spray force and coverage, Version 1.1.",
+          "https://www.epa.gov/watersense/showerheads",
+          "https://www.epa.gov/sites/production/files/2018-07/documents/ws-products-specification-showerheads-v1-1.pdf",
+          "https://www.epa.gov/sites/production/files/2018-07/documents/ws-products-showerheads-performance-testing.pdf"
+        ],
+        [
+          "USGS Water Science School. Water density and specific heat capacity.",
+          "https://www.usgs.gov/water-science-school/science/water-density",
+          "https://www.usgs.gov/water-science-school/science/specific-heat-capacity-and-water"
+        ],
+        [
+          "OpenStax, College Physics, temperature change and heat capacity, Q = mcΔT. Approximate water heat capacity 4186 J/(kg K).",
+          "https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity",
+          "https://pressbooks.bccampus.ca/collegephysics/chapter/temperature-change-and-heat-capacity/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        105501,
+        106000
+      ],
+      "sources": [
+        [
+          "EPA WaterSense. WaterSense-Labeled-Products-12292026.xlsx, 29 December 2026. Download Full Product List. Selected model references for educational calculations. No endorsement or market availability implied. SHA-256 25ad4482b96c51be42a08e908bf5f124be54ec4833602a48b14e5416fd1c8e7e.",
+          "https://lookforwatersense.epa.gov/Product-Search-Results-Showerhead.html",
+          "https://www.epa.gov/watersense/watersense-label"
+        ],
+        [
+          "NIST SP 811, Appendix B.8. Approximate US liquid gallon conversion to litres, 3.785412.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ],
+        [
+          "EPA WaterSense, Understanding Your Water Bill and Fix a Leak Week.",
+          "https://www.epa.gov/watersense/understanding-your-water-bill",
+          "https://www.epa.gov/watersense/fix-leak-week"
+        ],
+        [
+          "EPA WaterSense, Bathroom Faucets, comparison rate and faucet performance at specified test pressures. High-Efficiency Lavatory Faucet Specification, §2.2.",
+          "https://www.epa.gov/watersense/bathroom-faucets",
+          "https://www.epa.gov/sites/production/files/2017-01/documents/ws-products-spec-faucets.pdf"
+        ],
+        [
+          "EPA WaterSense, household water use.",
+          "https://www.epa.gov/watersense/how-we-use-water"
+        ]
+      ]
+    },
+    {
+      "id": [
+        106001,
+        106500
+      ],
+      "sources": [
+        [
+          "EPA WaterSense. WaterSense-Labeled-Products-12292026.xlsx, 29 December 2026. Download Full Product List. Selected model references for educational calculations. No endorsement or market availability implied. SHA-256 25ad4482b96c51be42a08e908bf5f124be54ec4833602a48b14e5416fd1c8e7e.",
+          "https://lookforwatersense.epa.gov/Product-Search-Results-Showerhead.html",
+          "https://www.epa.gov/watersense/watersense-label"
+        ],
+        [
+          "NIST SP 811, Appendix B.8. Approximate US liquid gallon conversion to litres, 3.785412.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ],
+        [
+          "EPA WaterSense, Understanding Your Water Bill and Fix a Leak Week.",
+          "https://www.epa.gov/watersense/understanding-your-water-bill",
+          "https://www.epa.gov/watersense/fix-leak-week"
+        ],
+        [
+          "EPA WaterSense, Residential Toilets, tank toilet specification editions 1.2 and 2.0. Reference material for volume and test terminology. Analysis uses the single-flush figures in the product list.",
+          "https://www.epa.gov/watersense/residential-toilets",
+          "https://www.epa.gov/sites/production/files/2017-01/documents/ws-products-spec-toilets.pdf",
+          "https://www.epa.gov/system/files/documents/2024-05/ws-products-indoor-tank-type-toilets-v2-final-spec.pdf"
+        ]
+      ]
     }
   ]
 }
