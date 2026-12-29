@@ -1216,6 +1216,147 @@
           "https://en.wikipedia.org/wiki/Arc_consistency"
         ]
       ]
+    },
+    {
+      "id": [
+        118501,
+        120000
+      ],
+      "sources": [
+        [
+          "Irish Marine Institute. Irish Weather Buoy Network, IWBNetwork. Hourly measurements from the 2001–2016 archive. Contains modified data, CC BY 4.0.",
+          "https://data.gov.ie/dataset/weather-buoy-network",
+          "https://data.gov.ie/api/3/action/package_show?id=weather-buoy-network",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "mexwell. Weather Buoy Network, Kaggle, 2024-02-22, CC BY-SA 4.0. Adapted station and weekly data shared under the same license. Filtered by UTC and QC_Flag 1. Height in metres, period in seconds and wind in knots. No gap filling.",
+          "https://www.kaggle.com/datasets/mexwell/weather-buoy-network",
+          "https://www.kaggle.com/api/v1/datasets/view/mexwell/weather-buoy-network",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        [
+          "Met Éireann. Buoys and waves in Irish waters. Weather observations, sea and swell.",
+          "https://www.met.ie/forecasts/marine-inland-lakes/buoys",
+          "https://www.met.ie/forecasts/marine-inland-lakes/waves"
+        ],
+        [
+          "NOAA. Significant wave height, the origin of ocean waves and the definition of a knot.",
+          "https://www.weather.gov/mfl/waves",
+          "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+          "https://oceanservice.noaa.gov/facts/nautical-mile-knot.html"
+        ],
+        [
+          "NIST, Guide to the SI and e-Handbook of Statistical Methods, measures of location and scatter plots.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/eda33q.htm"
+        ]
+      ]
+    },
+    {
+      "id": [
+        120001,
+        120500
+      ],
+      "sources": [
+        [
+          "Åse Lekang Sørensen (2021), Residential electric vehicle charging datasets from apartment buildings, Mendeley Data, V1, CC BY 4.0. DOI 10.17632/jbks2rcwyj.1. Dataset 1 only. Selected El_kWh and Duration_hours values converted to integers in hundredths of a kWh and seconds. No user, site ID or session times reproduced. New clock, price and flexibility exercises.",
+          "https://data.mendeley.com/datasets/jbks2rcwyj/1",
+          "https://doi.org/10.17632/jbks2rcwyj.1",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "A. L. Sørensen et al. Data in Brief 36, 107105 (2021), definitions, constant power assumptions and original collection dates. Copy of original CSV from Ansh Tanwar on Kaggle matched by SHA-256 against Mendeley Data.",
+          "https://doi.org/10.1016/j.dib.2021.107105",
+          "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8134705/fullTextXML",
+          "https://www.kaggle.com/datasets/anshtanwar/residential-ev-chargingfrom-apartment-buildings"
+        ],
+        [
+          "EIA, Measuring electricity. US DOE Alternative Fuels Data Center, charging at home and charging equipment. IEA Global EV Outlook 2024, charging trends. Prices used here are invented units per kWh for arithmetic only.",
+          "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+          "https://afdc.energy.gov/fuels/electricity-charging-home",
+          "https://afdc.energy.gov/fuels/electricity-stations",
+          "https://www.iea.org/reports/global-ev-outlook-2024/trends-in-electric-vehicle-charging"
+        ]
+      ]
+    },
+    {
+      "id": [
+        120501,
+        121500
+      ],
+      "sources": [
+        [
+          "Canggih P Wibowo, Badminton Game Data (BWF Super Series 2015–2017), point-by-point records, CC0. One unique completed match per case from 36 draws, 827 with an Indonesian entry. For each match the discipline, round, both association labels and all game scores were matched to a separate draw. Point order is from the CSV alone. No player images or text taken.",
+          "https://www.kaggle.com/datasets/canggih/badminton-game-data-bwf-super-series-20152017",
+          "https://en.wikipedia.org/wiki/BWF_Superseries",
+          "https://en.wikipedia.org/wiki/Badminton"
+        ],
+        [
+          "Checks on factual results only, 2017 BWF Super Series draws, group 1. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2017_All_England_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2017_India_Super_Series",
+          "https://en.wikipedia.org/wiki/2017_Malaysia_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2017_Singapore_Super_Series"
+        ],
+        [
+          "Checks on factual results only, 2017 BWF Super Series draws, group 2. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2017_Indonesia_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2017_Australian_Super_Series",
+          "https://en.wikipedia.org/wiki/2017_Korea_Open_Super_Series",
+          "https://en.wikipedia.org/wiki/2017_Japan_Super_Series"
+        ],
+        [
+          "Checks on factual results only, 2017 BWF Super Series draws, group 3. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2017_Denmark_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2017_French_Super_Series",
+          "https://en.wikipedia.org/wiki/2017_China_Open_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2017_Hong_Kong_Super_Series"
+        ],
+        [
+          "Checks on factual results only, 2016 BWF Super Series draws, group 1. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2016_All_England_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2016_India_Super_Series",
+          "https://en.wikipedia.org/wiki/2016_Malaysia_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2016_Singapore_Super_Series"
+        ],
+        [
+          "Checks on factual results only, 2016 BWF Super Series draws, group 2. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2016_Indonesia_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2016_Australian_Super_Series",
+          "https://en.wikipedia.org/wiki/2016_Korea_Open_Super_Series",
+          "https://en.wikipedia.org/wiki/2016_Japan_Super_Series"
+        ],
+        [
+          "Checks on factual results only, 2016 BWF Super Series draws, group 3. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2016_Denmark_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2016_French_Super_Series",
+          "https://en.wikipedia.org/wiki/2016_China_Open_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2016_Hong_Kong_Super_Series"
+        ],
+        [
+          "Checks on factual results only, 2015 BWF Super Series draws, group 1. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2015_All_England_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2015_India_Super_Series",
+          "https://en.wikipedia.org/wiki/2015_Malaysia_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2015_Singapore_Super_Series"
+        ],
+        [
+          "Checks on factual results only, 2015 BWF Super Series draws, group 2. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2015_Indonesia_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2015_Australian_Super_Series",
+          "https://en.wikipedia.org/wiki/2015_Korea_Open_Super_Series",
+          "https://en.wikipedia.org/wiki/2015_Japan_Super_Series"
+        ],
+        [
+          "Checks on factual results only, 2015 BWF Super Series draws, group 3. English Wikipedia, individual event brackets.",
+          "https://en.wikipedia.org/wiki/2015_Denmark_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2015_French_Super_Series",
+          "https://en.wikipedia.org/wiki/2015_China_Open_Super_Series_Premier",
+          "https://en.wikipedia.org/wiki/2015_Hong_Kong_Super_Series"
+        ]
+      ]
     }
   ]
 }
