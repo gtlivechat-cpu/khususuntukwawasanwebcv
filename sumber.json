@@ -999,6 +999,106 @@
           "https://www.nist.gov/pml/owm/si-units-length"
         ]
       ]
+    },
+    {
+      "id": [
+        112501,
+        114000
+      ],
+      "sources": [
+        [
+          "Daniel Silalahi, Indonesia Daily Weather: 31 Cities since 2000, version 76 (2026-12-28). Daily precipitation sums in mm and precipitation hours from Open-Meteo Historical Weather API. Data licensed CC BY 4.0, aggregated and compared by the editors. City coordinates and all 9,672 full calendar months checked against the archived summary through 2025.",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/76",
+          "https://www.kaggle.com/api/v1/datasets/view/danielaijdkx/indonesia-daily-weather-31-cities",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Open-Meteo, ECMWF. Contains modified Copernicus Climate Change Service information. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. Historical model estimates, no station or forecast claims.",
+          "https://open-meteo.com/en/docs/historical-weather-api",
+          "https://open-meteo.com/en/licence",
+          "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview"
+        ],
+        [
+          "Climdex, indices of climate extremes. Wet-day threshold and calculation principles adapted here to calendar half years. NIST, SI Units, Volume.",
+          "https://www.climdex.org/learn/indices/",
+          "https://www.nist.gov/pml/owm/si-units-volume"
+        ]
+      ]
+    },
+    {
+      "id": [
+        114001,
+        114500
+      ],
+      "sources": [
+        [
+          "Selected Olympic swimming finals, 1948–2024. Data Science Donut, Olympic Swimming History (1912 to 2020), CC0, April 2023. Three leading times per final retained only after comparison with a second source. No participant list or personal data.",
+          "https://www.kaggle.com/datasets/datasciencedonut/olympic-swimming-1912-to-2020",
+          "https://www.kaggle.com/api/v1/datasets/view/datasciencedonut/olympic-swimming-1912-to-2020"
+        ],
+        [
+          "Olympedia swimming results, including Tokyo 2020 held in 2021 and Paris 2024. Checked against medal summary times. Original ranking of gaps, comparison sample and model splits.",
+          "https://www.olympedia.org/sports/SWM",
+          "https://www.olympedia.org/editions/59/sports/SWM",
+          "https://www.olympedia.org/editions/61/sports/SWM",
+          "https://www.olympedia.org/editions/63/sports/SWM"
+        ],
+        [
+          "Wikipedia contributors. Swimming at the Summer Olympics, podium time cross-check by edition. Numeric results only.",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1948_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1952_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1956_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1960_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1964_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1968_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1972_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1976_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1980_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1984_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1988_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1992_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_1996_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_2000_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_2004_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_2008_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_2012_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_2016_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_2020_Summer_Olympics",
+          "https://en.wikipedia.org/wiki/Swimming_at_the_2024_Summer_Olympics"
+        ],
+        [
+          "Swim England, Swimming at the Olympics, distances and strokes. World Aquatics, swimming. Encyclopaedia Britannica, Swimming.",
+          "https://www.swimming.org/sport/swimming-at-the-olympics/",
+          "https://www.worldaquatics.com/swimming/competitions",
+          "https://www.britannica.com/sports/swimming-sport",
+          "https://en.wikipedia.org/wiki/Medley_swimming"
+        ]
+      ]
+    },
+    {
+      "id": [
+        114501,
+        115500
+      ],
+      "sources": [
+        [
+          "Ernesto Aguilar Madrid (2021), Short-term electricity load forecasting (Panama case study), Mendeley Data, V1, CC BY 4.0. National CND demand from continuous dataset.csv. File SHA-256 ef52f68fc8989d02ff2f2565134014eaf9707318a8389d4022cd38d44656fbce checked against original deposit. Hourly figures rounded to four decimals before analysis. Original profiles, reference comparisons and simulations.",
+          "https://doi.org/10.17632/byx7sztj59.1",
+          "https://data.mendeley.com/datasets/byx7sztj59/1",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Saurabh Shahane, Electricity Load Forecasting (duplicate of original continuous file, CC BY 4.0). Data from the Panama CND post-dispatch reports. No external forecasts used. The 1000 most recent dates meeting the stated coverage and comparison cutoffs were selected.",
+          "https://www.kaggle.com/datasets/saurabhshahane/electricity-load-forecasting",
+          "https://www.cnd.com.pa/"
+        ],
+        [
+          "E. Aguilar Madrid and N. Antonio (2021), Short-Term Electricity Load Forecasting with Machine Learning, Information 12(2), 50. Hourly load expressed in MWh, definitions of errors. EIA glossary and measurement guide.",
+          "https://www.mdpi.com/2078-2489/12/2/50",
+          "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+          "https://www.eia.gov/tools/glossary/index.php?id=L"
+        ]
+      ]
     }
   ]
 }
