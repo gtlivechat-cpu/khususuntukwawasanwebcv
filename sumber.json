@@ -1099,6 +1099,123 @@
           "https://www.eia.gov/tools/glossary/index.php?id=L"
         ]
       ]
+    },
+    {
+      "id": [
+        115501,
+        116000
+      ],
+      "sources": [
+        [
+          "Original teaching sentences and translations. Gender and noun forms checked against German Nouns by gambolputty, derived from German Wiktionary contributors, CC BY-SA 4.0. Selected forms reorganized for teaching under the same licence. Original entries at de.wiktionary.org/wiki/ followed by the case-sensitive German headword.",
+          "https://github.com/gambolputty/german-nouns",
+          "https://raw.githubusercontent.com/gambolputty/german-nouns/master/german_nouns/nouns.csv",
+          "https://de.wiktionary.org/",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        [
+          "Noun and article declension, plural formation. Lingolia and German grammar reference summaries, consulted for rules.",
+          "https://deutsch.lingolia.com/en/grammar/nouns-and-articles/declension",
+          "https://deutsch.lingolia.com/en/grammar/nouns-and-articles/plural",
+          "https://en.wikipedia.org/wiki/German_grammar",
+          "https://en.wikipedia.org/wiki/German_nouns",
+          "https://en.wikipedia.org/wiki/German_articles"
+        ],
+        [
+          "German IPA Pronunciation Dictionary, cdminix, CC0. Selected pronunciations of the singular, not a recording or a list of dialect forms. Standard German phonology.",
+          "https://www.kaggle.com/datasets/cdminix/german-ipa-pronunciation-dictionary",
+          "https://en.wikipedia.org/wiki/Standard_German_phonology"
+        ]
+      ]
+    },
+    {
+      "id": [
+        116001,
+        117500
+      ],
+      "sources": [
+        [
+          "World Port Index (Pub. 150), NGA. Rajkumar Pandey, World Port Index Data, August 2023 mirror, CC0. Cross-checked with the UpdatedPub150.csv September 2023 file provided by mexwell. Only common port name, point, geographic code, harbor type and size facts retained for map education. 1500 selected entries. Not for navigation.",
+          "https://www.kaggle.com/datasets/rajkumarpandey02/world-wide-port-index-data",
+          "https://www.kaggle.com/datasets/mexwell/world-port-index",
+          "https://msi.nga.mil/Publications/WPI"
+        ],
+        [
+          "Natural Earth 1:110m land, public domain, simplified in the spherical Mercator projection and cropped near 76° in each hemisphere for original diagrams. No outside images or tile requests.",
+          "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "https://www.naturalearthdata.com/about/terms-of-use/"
+        ],
+        [
+          "Spherical Mercator geometry, map coordinates and spherical azimuthal equidistant projection. Scale and distance calculations use an illustrative 6371 km radius. WGS84 distance evaluated with GeographicLib for comparison.",
+          "https://www.usgs.gov/publications/map-projections-a-working-manual",
+          "https://proj.org/en/stable/operations/projections/merc.html",
+          "https://proj.org/en/stable/operations/projections/aeqd.html",
+          "https://developers.google.com/maps/documentation/javascript/coordinates",
+          "https://geographiclib.sourceforge.io/html/python/code.html",
+          "https://geographiclib.sourceforge.io/C++/doc/geodesic.html",
+          "https://www.usgs.gov/faqs/how-much-distance-does-a-degree-minute-and-second-cover-your-maps",
+          "https://en.wikipedia.org/wiki/Earth_radius",
+          "https://proj.org/en/stable/geodesic.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        117501,
+        118000
+      ],
+      "sources": [
+        [
+          "National Gallery of Art, Washington. Open Data Program (CC0). Accession numbers, titles, artist credits, classifications and dimensions. No photographs.",
+          "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/README.md",
+          "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+          "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects_dimensions.csv"
+        ],
+        [
+          "National Gallery of Art. Artist and object relationships in the collection.",
+          "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects_constituents.csv",
+          "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/constituents.csv",
+          "https://www.nga.gov/artworks"
+        ],
+        [
+          "ISO 216:2007. Markus Kuhn, University of Cambridge. A-series trimmed paper sizes.",
+          "https://www.iso.org/standard/36631.html",
+          "https://www.cl.cam.ac.uk/~mgk25/iso-paper.html"
+        ],
+        [
+          "NIST, SI Units — Length. Adobe, Photoshop image resolution and dimensions.",
+          "https://www.nist.gov/pml/owm/si-units-length",
+          "https://helpx.adobe.com/photoshop/using/resizing-image.html"
+        ],
+        [
+          "Northeast Document Conservation Center. Preservation Leaflet 4.10. Matting and Framing for Art and Artifacts on Paper.",
+          "https://www.nedcc.org/free-resources/preservation-leaflets/4.-storage-and-handling/4.10-matting-and-framing-for-art-and-artifacts-on-paper"
+        ]
+      ]
+    },
+    {
+      "id": [
+        118001,
+        118500
+      ],
+      "sources": [
+        [
+          "500 original 6 by 6 cross-sum layouts, clues and logic traces. Different even up to rotation, reflection and relabelling. Independently enumerated solutions."
+        ],
+        [
+          "Conventions of arithmetic crosswords. General rules only. All grids are new.",
+          "https://en.wikipedia.org/wiki/Kakuro",
+          "https://www.nikoli.co.jp/en/puzzles/kakuro/",
+          "https://www.conceptispuzzles.com/index.aspx?uri=puzzle/kakuro/rules"
+        ],
+        [
+          "Maths Is Fun, combinations and permutations. Background on finite constraints and local consistency.",
+          "https://www.mathsisfun.com/combinatorics/combinations-permutations.html",
+          "https://en.wikipedia.org/wiki/Constraint_satisfaction_problem",
+          "https://en.wikipedia.org/wiki/Arc_consistency"
+        ]
+      ]
     }
   ]
 }
