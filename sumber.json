@@ -605,7 +605,7 @@
       "sources": [
         [
           "The Meteoritical Society via NASA, Meteorite Landings. Historical table, 1500 selected records agreed in both distributions. The record numbers identify the subset.",
-          "https://catalog.data.gov/dataset/meteorite-landings"
+          "https://www.kaggle.com/api/v1/datasets/view/nasa/meteorite-landings"
         ],
         [
           "TidyTuesday 2019-06-11. NASA and The Meteoritical Society.",
@@ -1008,7 +1008,7 @@
       "sources": [
         [
           "Daniel Silalahi, Indonesia Daily Weather: 31 Cities since 2000, version 76 (2026-12-28). Daily precipitation sums in mm and precipitation hours from Open-Meteo Historical Weather API. Data licensed CC BY 4.0, aggregated and compared by the editors. City coordinates and all 9,672 full calendar months checked against the archived summary through 2025.",
-          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/76",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities",
           "https://www.kaggle.com/api/v1/datasets/view/danielaijdkx/indonesia-daily-weather-31-cities",
           "https://creativecommons.org/licenses/by/4.0/"
         ],
@@ -1269,7 +1269,7 @@
         [
           "A. L. Sørensen et al. Data in Brief 36, 107105 (2021), definitions, constant power assumptions and original collection dates. Copy of original CSV from Ansh Tanwar on Kaggle matched by SHA-256 against Mendeley Data.",
           "https://doi.org/10.1016/j.dib.2021.107105",
-          "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8134705/fullTextXML",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8134705/",
           "https://www.kaggle.com/datasets/anshtanwar/residential-ev-chargingfrom-apartment-buildings"
         ],
         [
